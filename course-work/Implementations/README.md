@@ -40,9 +40,9 @@
 ## 3. Модели на данните и визуализации
 
 ### Архитектура на базата данни и Data Warehouse
-| Физически модел (`Database Diagram.png`) | Модел на склад от данни (`Data Warehouse.png`) |
+| Физически модел (`Database_Diagram.png`) | Модел на склад от данни (`Data_Warehouse.png`) |
 | :---: | :---: |
-| ![Физически модел](Database Diagram.png) | ![Data Warehouse](Data Warehouse.png) |
+| ![Физически модел](Database_Diagram.png) | ![Data Warehouse](Data_Warehouse.png) |
 
 ### Демонстрация на програмните обекти (SSMS)
 * **Скаларна функция (`GetAverageCourseRating`):**
