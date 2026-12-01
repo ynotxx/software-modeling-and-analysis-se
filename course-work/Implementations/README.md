@@ -42,7 +42,7 @@
 ### Архитектура на базата данни и Data Warehouse
 | Физически модел (`Database_Diagram.png`) | Модел на склад от данни (`Data_Warehouse.png`) |
 | :---: | :---: |
-| ![Физически модел](Database_Diagram.png) | ![Data Warehouse](Data_Warehouse.png) |
+| ![Физически модел](Database_Diagram.png?v=2) | ![Data Warehouse](Data_Warehouse.png?v=2) |
 
 ### Демонстрация на програмните обекти (SSMS)
 * **Скаларна функция (`GetAverageCourseRating`):**
