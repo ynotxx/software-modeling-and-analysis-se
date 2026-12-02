@@ -1,4 +1,4 @@
-USE EduPlatformDB;
+USE UdemyDB;
 GO
 
 CREATE TRIGGER trg_CreatePayment_AfterEnrollment

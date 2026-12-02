@@ -1,4 +1,4 @@
-USE EduPlatformDB;
+USE UdemyDB;
 GO
 
 INSERT INTO [USER] (Username, Email, Password, Phone_Number, Date_Of_Birth) VALUES
@@ -55,24 +55,24 @@ INSERT INTO COURSE (Instructor_ID, Title, Description, Price, Level, Published_D
 (10, 'Excel for Business Finance', 'Pivot tables, financial forecasting and macros.', 45.00, 'Intermediate', '2025-08-03');
 
 INSERT INTO LESSON (Course_ID, Title, Duration_Minutes, Video_URL) VALUES
-(1, 'Introduction to .NET', 25, 'https://cdn.eduplatform.bg/cs-01'),
-(1, 'Variables and Loops', 40, 'https://cdn.eduplatform.bg/cs-02'),
-(2, 'Indexes and Execution Plans', 45, 'https://cdn.eduplatform.bg/sql-01'),
-(2, 'Stored Procedures and Triggers', 50, 'https://cdn.eduplatform.bg/sql-02'),
-(3, 'Connecting Data Sources', 30, 'https://cdn.eduplatform.bg/pbi-01'),
-(3, 'DAX Measures and Visuals', 45, 'https://cdn.eduplatform.bg/pbi-02'),
-(4, 'Pandas DataFrames', 35, 'https://cdn.eduplatform.bg/py-01'),
-(5, 'Color Theory and Typography', 30, 'https://cdn.eduplatform.bg/fig-01'),
-(6, 'Components and Hooks', 50, 'https://cdn.eduplatform.bg/react-01'),
-(7, 'Sprint Planning Basics', 25, 'https://cdn.eduplatform.bg/agile-01'),
-(8, 'Controllers and Middleware', 40, 'https://cdn.eduplatform.bg/api-01'),
-(9, 'Common Web Vulnerabilities', 35, 'https://cdn.eduplatform.bg/sec-01'),
-(9, 'Firewalls and Encryption', 45, 'https://cdn.eduplatform.bg/sec-02'),
-(10, 'Writing Dockerfiles', 40, 'https://cdn.eduplatform.bg/doc-01'),
-(10, 'Kubernetes Pods and Services', 55, 'https://cdn.eduplatform.bg/doc-02'),
-(11, 'Keyword Research Strategies', 30, 'https://cdn.eduplatform.bg/seo-01'),
-(12, 'Linear Regression and Classification', 50, 'https://cdn.eduplatform.bg/ml-01'),
-(13, 'Dynamic Financial Models', 40, 'https://cdn.eduplatform.bg/xls-01');
+(1, 'Introduction to .NET', 25, 'https://cdn.udemy-demo.com/cs-01'),
+(1, 'Variables and Loops', 40, 'https://cdn.udemy-demo.com/cs-02'),
+(2, 'Indexes and Execution Plans', 45, 'https://cdn.udemy-demo.com/sql-01'),
+(2, 'Stored Procedures and Triggers', 50, 'https://cdn.udemy-demo.com/sql-02'),
+(3, 'Connecting Data Sources', 30, 'https://cdn.udemy-demo.com/pbi-01'),
+(3, 'DAX Measures and Visuals', 45, 'https://cdn.udemy-demo.com/pbi-02'),
+(4, 'Pandas DataFrames', 35, 'https://cdn.udemy-demo.com/py-01'),
+(5, 'Color Theory and Typography', 30, 'https://cdn.udemy-demo.com/fig-01'),
+(6, 'Components and Hooks', 50, 'https://cdn.udemy-demo.com/react-01'),
+(7, 'Sprint Planning Basics', 25, 'https://cdn.udemy-demo.com/agile-01'),
+(8, 'Controllers and Middleware', 40, 'https://cdn.udemy-demo.com/api-01'),
+(9, 'Common Web Vulnerabilities', 35, 'https://cdn.udemy-demo.com/sec-01'),
+(9, 'Firewalls and Encryption', 45, 'https://cdn.udemy-demo.com/sec-02'),
+(10, 'Writing Dockerfiles', 40, 'https://cdn.udemy-demo.com/doc-01'),
+(10, 'Kubernetes Pods and Services', 55, 'https://cdn.udemy-demo.com/doc-02'),
+(11, 'Keyword Research Strategies', 30, 'https://cdn.udemy-demo.com/seo-01'),
+(12, 'Linear Regression and Classification', 50, 'https://cdn.udemy-demo.com/ml-01'),
+(13, 'Dynamic Financial Models', 40, 'https://cdn.udemy-demo.com/xls-01');
 
 INSERT INTO COURSE_CATEGORY (Course_ID, Category_ID) VALUES
 (1, 1),

@@ -1,4 +1,4 @@
-USE EduPlatformDB;
+USE UdemyDB;
 GO
 
 CREATE PROCEDURE CreateEnrollment

@@ -1,4 +1,4 @@
-USE EduPlatformDB;
+USE UdemyDB;
 GO
 
 CREATE FUNCTION dbo.GetAverageCourseRating (@Course_ID INT)
