@@ -50,6 +50,7 @@
  
 ### Демонстрация на програмните обекти (SSMS)
 * **Скаларна функция (`GetAverageCourseRating`):**
+  
   ![Резултат от функция](function_result.png)
 * **Съхранена процедура (`CreateEnrollment`):**
   ![Резултат от процедура](procedure_result.png)
